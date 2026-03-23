@@ -196,17 +196,17 @@ mod tests {
     #[test]
     fn default_config_stats() {
         assert_eq!(DefaultConfig::MAX_PAGES, 32);
-        assert_eq!(DefaultConfig::MAX_SHARDS, 8192);
-        assert_eq!(DefaultConfig::MAX_THREADS, 8192);
+        assert_eq!(DefaultConfig::MAX_SHARDS, 131072);
+        assert_eq!(DefaultConfig::MAX_THREADS, 131072);
         assert_eq!(DefaultConfig::INITIAL_PAGE_SIZE, 32);
         assert_eq!(DefaultConfig::INITIAL_SZ, 32);
         assert_eq!(DefaultConfig::ADDR_INDEX_SHIFT, 6);
         assert_eq!(DefaultConfig::USED_BITS, WIDTH);
-        assert_eq!(RefCount::<DefaultConfig>::LEN, 49);
+        assert_eq!(RefCount::<DefaultConfig>::LEN, 53);
         assert_eq!(Lifecycle::<DefaultConfig>::LEN, 2);
-        assert_eq!(LifecycleGen::<DefaultConfig>::LEN, 13);
-        assert_eq!(Generation::<DefaultConfig>::LEN, 13);
-        assert_eq!(Tid::<DefaultConfig>::LEN, 13);
+        assert_eq!(LifecycleGen::<DefaultConfig>::LEN, 9);
+        assert_eq!(Generation::<DefaultConfig>::LEN, 9);
+        assert_eq!(Tid::<DefaultConfig>::LEN, 17);
         assert_eq!(Addr::<DefaultConfig>::LEN, 38);
     }
 
